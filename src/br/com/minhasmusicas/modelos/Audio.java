@@ -9,7 +9,7 @@ public class Audio {
     public void curte(){
         totalCurtidas ++;
     }
-    public void reprodut(){
+    public void reproduz(){
         this.totalReproducoes ++;
     }
 
